@@ -3,11 +3,11 @@ import type { MemberFormState, PredefinedEvent } from '../modules/registration/t
 // Predefined IEEE events with fixed, predefined dates
 export const PREDEFINED_EVENTS: PredefinedEvent[] = [
   { // Both , Single , Team ... types for event Type 
-    id: 'KiCAD-2026',
+    id: 'github-001',
     type : "Single",
-    name: 'KiCAD-competition',
-    date: '2026-10-29',
-    displayDate: '29 October 2026',
+    name: 'GitHub Workshop',
+    date: '2026-12-02',
+    displayDate: '02 December 2026',
   },
 ];
 
